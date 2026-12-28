@@ -107,16 +107,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Ambil data dari form
         const name = document.getElementById('name').value.trim();
-        const email = document.getElementById('email').value.trim();
+        const phone = document.getElementById('phone').value.trim();
         const message = document.getElementById('message').value.trim();
 
-        if (name && email && message) {
+        if (name && phone && message) {
             // Susun teks pesan dengan encodeURIComponent agar karakter khusus (spasi, enter, dll) terbaca dengan baik
             const formattedText = `Halo, saya ingin menghubungi Anda melalui website Portofolio.
 
     📌 *Detail Pengirim:*
     • *Nama:* ${name}
-    • *Nomor:* ${email}
+    • *Nomor:* ${phone}
 
     💬 *Pesan:*
     ${message}`;
